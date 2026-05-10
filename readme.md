@@ -45,6 +45,7 @@ A curated collection of the best AI-powered development tools to enhance your co
   - [v0](https://v0.dev/) - Best for building simple prototypes
   - [Bolt.new](https://bolt.new/?rid=ppikut) - Best for building MVPs
   - [Cursor](https://www.cursor.com/) - Best AI-powered code editor
+  - [agenttrace](https://github.com/luoyuctl/agenttrace) - Local TUI and reports for inspecting AI coding-agent sessions, costs, tool calls, and run history
 
 
 ## Best v0 and Bolt.new Alternatives
