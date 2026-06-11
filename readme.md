@@ -169,3 +169,4 @@ A Curated list of Starter Templates so you don't have to start from scratch  Use
 
 *Coming soon - A collection of tutorials and guides for learning AI-powered development.*
 
+- [Wikivibe](https://wikivibe.ru/en/) - Practical knowledge base for AI-assisted development with guides, a glossary, jobs, and a public MCP endpoint.
