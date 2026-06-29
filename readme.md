@@ -94,6 +94,7 @@ Curated list of AI Mobile App Builders for building iOS and Android Apps:
 
 Leading AI-powered code editors:
 
+- [AI Coding Tools Guide: Cursor Alternatives](https://ai-coding-tools-guide.vercel.app/cursor-alternatives/) - Workflow-based comparison guide for choosing between Cursor, Windsurf, Claude Code, Cline, GitHub Copilot, Trae, Aider, Continue, and MCP-enabled setups.
 - [Google IDX](https://idx.google.com/)
 - [GitHub Copilot](https://github.com/features/copilot/)
 - [Replit](https://replit.com/)
@@ -168,4 +169,3 @@ A Curated list of Starter Templates so you don't have to start from scratch  Use
 ## AI Coding Tutorials
 
 *Coming soon - A collection of tutorials and guides for learning AI-powered development.*
-
