@@ -163,6 +163,8 @@ A Curated list of Starter Templates so you don't have to start from scratch  Use
 
 - [Electron Quick Start](https://github.com/electron/electron-quick-start) - Official minimal Electron boilerplate for building cross-platform desktop applications.
 
+- [Vibe-Coding Prompt Template](https://github.com/KhazP/vibe-coding-prompt-template) - Prompt and document templates that take an idea through research, PRD, and technical design, then generate the AGENTS.md instructions an AI code editor builds from.
+
 
 
 ## AI Coding Tutorials
