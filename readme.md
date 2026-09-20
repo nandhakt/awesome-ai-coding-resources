@@ -46,6 +46,9 @@ A curated collection of the best AI-powered development tools to enhance your co
   - [Bolt.new](https://bolt.new/?rid=ppikut) - Best for building MVPs
   - [Cursor](https://www.cursor.com/) - Best AI-powered code editor
 
+- [NextReset](https://nextreset.ai/) - Check source-linked Codex reset history and official AI incidents; save a personal reset timer locally.
+
+
 
 ## Best v0 and Bolt.new Alternatives
 
