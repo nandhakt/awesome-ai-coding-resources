@@ -45,6 +45,7 @@ A curated collection of the best AI-powered development tools to enhance your co
   - [v0](https://v0.dev/) - Best for building simple prototypes
   - [Bolt.new](https://bolt.new/?rid=ppikut) - Best for building MVPs
   - [Cursor](https://www.cursor.com/) - Best AI-powered code editor
+  - [ReMynd](https://remyndai.com) - Desktop app that gives your computer local photographic memory for you and your AI agents. Works with Claude Code, Codex, or any MCP agent on the free plan; local transcription and zero-retention cloud AI endpoints.
 
 
 ## Best v0 and Bolt.new Alternatives
